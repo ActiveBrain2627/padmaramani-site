@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<title>Terms of Use</title>
+<link rel="icon" href="icon.png?v=108b">
+<link rel="apple-touch-icon" href="icon.png?v=108b">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+
+  :root {
+    --bg: #FCF9F2;
+    --surface: #FFFFFF;
+    --text: #1E2B28;
+    --text-muted: #5A6B67;
+    --accent: #23807A;
+    --accent-soft: #E3F1EF;
+    --border: #E6E1D6;
+    --warn: #B5580A;
+    --warn-soft: #FBF0E3;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #102D32;
+    --surface: #173A40;
+    --text: #F4F1E8;
+    --text-muted: #9DB5B1;
+    --accent: #46C4B8;
+    --accent-soft: #173F43;
+    --border: #25484D;
+      --warn: #E0A458;
+      --warn-soft: #2E2416;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #102D32;
+    --surface: #173A40;
+    --text: #F4F1E8;
+    --text-muted: #9DB5B1;
+    --accent: #46C4B8;
+    --accent-soft: #173F43;
+    --border: #25484D;
+    --warn: #E0A458;
+    --warn-soft: #2E2416;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Nunito', system-ui, sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+
+  .masthead {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding-bottom: 28px;
+    margin-bottom: 40px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .eyebrow {
+    font-family: 'Nunito', system-ui, sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+
+  h1 {
+    font-family: 'Nunito', system-ui, sans-serif;
+    font-weight: 700;
+    font-size: 2.1rem;
+    margin: 4px 0 0;
+    text-wrap: balance;
+  }
+
+  .meta {
+    font-family: 'Nunito', system-ui, sans-serif;
+    font-size: 12.5px;
+    color: var(--text-muted);
+    margin-top: 4px;
+  }
+
+  .lede {
+    font-size: 1.05rem;
+    color: var(--text-muted);
+    margin: 24px 0 0;
+    max-width: 60ch;
+  }
+
+  section { margin-top: 40px; }
+
+  .num {
+    font-family: 'Nunito', system-ui, sans-serif;
+    font-size: 13px;
+    color: var(--accent);
+    letter-spacing: 0.04em;
+  }
+
+  h2 {
+    font-family: 'Nunito', system-ui, sans-serif;
+    font-weight: 600;
+    font-size: 1.35rem;
+    margin: 2px 0 12px;
+    padding-left: 8px;
+    border-left: 3px solid var(--accent);
+  }
+  h2 .num { display: block; margin-bottom: 2px; }
+
+  h3 {
+    font-family: 'Nunito', system-ui, sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+    margin: 20px 0 8px;
+    color: var(--text);
+  }
+
+  p { margin: 0 0 14px; max-width: 65ch; }
+  p:last-child { margin-bottom: 0; }
+
+  ul { margin: 0 0 14px; padding-left: 22px; max-width: 65ch; }
+  li { margin-bottom: 6px; }
+
+  strong { color: var(--text); font-weight: 600; }
+
+  table {
+    width: 100%;
+    max-width: 65ch;
+    border-collapse: collapse;
+    margin: 8px 0 18px;
+    font-size: 0.95rem;
+  }
+  th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th {
+    font-family: 'Nunito', system-ui, sans-serif;
+    font-size: 11.5px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  .callout {
+    background: var(--accent-soft);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 18px;
+    margin: 18px 0;
+    font-size: 0.95rem;
+  }
+  .callout p { margin: 0; max-width: none; }
+
+  .warn {
+    background: var(--warn-soft);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--warn);
+    border-radius: 8px;
+    padding: 16px 18px;
+    margin: 18px 0;
+    font-size: 0.95rem;
+  }
+  .warn p { margin: 0; max-width: none; }
+  .warn strong { color: var(--warn); }
+
+  .fill { font-weight: 700; }
+
+  footer {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 13px;
+  }
+
+  a { color: var(--accent); }
+
+  @media (max-width: 480px) {
+    h1 { font-size: 1.7rem; }
+  }
+  .masthead { align-items: center; text-align: center; }
+  .brand { font-family: 'Nunito', system-ui, sans-serif; font-weight: 700; font-size: 34px; line-height: 1.2; color: var(--text); margin: 0 0 10px; }
+
+  .tablewrap { margin: 18px 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.92rem; line-height: 1.5; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+  th { background: var(--accent-soft); font-weight: 700; }
+  tr:last-child td { border-bottom: none; }
+  @media (max-width: 560px) {
+    table, tbody, tr, td { display: block; width: 100%; }
+    table { border: none; background: none; }
+    tr:first-child { display: none; }
+    tr { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; margin: 0 0 10px; padding: 4px 0; }
+    td { border-bottom: none; padding: 4px 14px; }
+    td::before { content: attr(data-label); display: block; font-size: 0.78rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.04em; }
+  }
+  .app-icon { display: block; width: 128px; height: 128px; margin: 0 auto 2px; }
+  /* Same size as the app's Home icon: 128 pt, 96 pt on short phones (BrandMark.tsx useIconPx). */
+  @media (max-height: 739px) { .app-icon { width: 96px; height: 96px; } }
+</style>
+
+</head>
+<body>
+<div class="wrap">
+  <div class="masthead">
+    <img class="app-icon" src="icon.png?v=108b" width="128" height="128" alt="60 Second Puzzles app icon">
+    <span class="brand">60 Second Puzzles</span>
+    <h1>Terms of Use</h1>
+    <div class="meta">Effective date: <span class="fill">September 4, 2026</span> &nbsp;·&nbsp; Last updated: <span class="fill">December 2, 2026</span></div>
+  </div>
+
+  <p class="lede">These Terms govern your use of 60 Second Puzzles. By downloading, installing, or using the app, you agree to them. Please read them before playing. In these Terms, "we," "us," and "our" mean the developer or developers of 60 Second Puzzles, as identified on the app's listing in the Apple App Store or Google Play.</p>
+
+  <section>
+    <h2><span class="num">1</span>Eligibility</h2>
+    <p>You must be at least <strong>13 years old</strong> to use this app. By using it, you confirm you meet this requirement. This app is not directed at children under 13, and we do not knowingly permit their use.</p>
+    <p>By using the app, you also represent that: (a) you are not located in, under the control of, or a national or resident of any country subject to a U.S. government embargo or designated as a "terrorist supporting" country; and (b) you are not on any U.S. government list of prohibited or restricted parties. If either becomes untrue, you must stop using the app.</p>
+    <p><strong>Availability.</strong> The app is available only in the countries and regions where Apple and Google make it available. If you are somewhere the app is not offered, do not use it.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">2</span>What this app is — and isn't</h2>
+    <p>60 Second Puzzles offers casual puzzles — such as geometry, logic, memory, number, visual and word puzzles, plus a Daily Challenge that gives everyone the same puzzles on the same day.</p>
+    <div class="warn">
+      <p><strong>This app is not a medical device, therapy, or scientifically validated cognitive treatment.</strong> We make no claim that playing this app improves memory, intelligence, prevents cognitive decline, or produces any specific real-world outcome. Nothing in the app is medical, psychological, or professional advice. If you have concerns about your cognitive health, consult a qualified healthcare professional — do not rely on this app as a substitute.</p>
+    </div>
+    <div class="warn">
+      <p><strong>Pulsing visuals and vibration.</strong> Each round has a countdown clock. In its last seconds the clock shows a pulsing glow that changes color, and on phones that support it the app plays a short, light vibration (haptics). This is for entertainment only. If you are sensitive to flashing or pulsing images, to vibration, or have a health condition that these could affect (for example photosensitive epilepsy, a heart condition, or an implanted medical device), talk to your doctor before playing, or do not play. The app follows your device's settings: if you turn off haptics (on iPhone, Settings &gt; Sounds &amp; Haptics; on Android, your vibration and touch-feedback settings) the app does not vibrate, and if you turn on Reduce Motion (Accessibility) or Remove animations (Android), the glow stays steady instead of pulsing. Stop playing at once if you feel unwell, dizzy, or uncomfortable, and seek medical advice if needed. You play at your own risk, and to the fullest extent permitted by law we are not responsible for any effect the app's visuals, colors or vibration may have on you.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="num">3</span>License to use the app</h2>
+    <p>We grant you a personal, non-exclusive, non-transferable, revocable license to use 60 Second Puzzles on devices you own or control, for your own personal, non-commercial use. You may not copy, modify, reverse-engineer, redistribute, or create derivative works from the app except as permitted by applicable law.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">4</span>Free tier and ads</h2>
+    <p>The free version of the app includes <strong>one timed 60-second round per day</strong>. You can unlock up to <strong>five bonus rounds per day</strong> by watching a rewarded video ad before each one. These daily limits reset at the start of each day (UTC) and we may change them in the future.</p>
+    <p>The free version also shows advertisements through Google AdMob, including full-screen (interstitial) and rewarded video ads. Ad content is selected and served by Google and its advertising partners; we do not control the specific content of individual ads or whether an ad is available at any given moment. If no ad is available, we currently give you one bonus round per day without an ad; this is a courtesy that we may change or remove at any time, and beyond it a bonus round may be unavailable.</p>
+    <p>Where required by law or by Apple's or Google's rules, you will be asked for your consent (on iOS, for permission to track) before personalized ads are shown. You may decline; you will still see ads, but they may be less relevant. See our Privacy Policy for details.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">5</span>Premium subscription</h2>
+    <p>A Premium subscription removes ads and unlocks: unlimited timed rounds, the ability to choose which puzzle types you play instead of the random mix of all of them, and the ability to choose the difficulty level (Basic, Intermediate, or Advanced). Premium features may change over time. Subscriptions are sold, billed, and managed by Apple (App Store) or Google (Google Play), not by us.</p>
+    <div class="tablewrap">
+      <table>
+        <tr><th>Plan</th><th>Price (US)</th><th>Billing</th></tr>
+        <tr><td data-label="Plan">Monthly</td><td data-label="Price (US)"><span class="fill">$4.99</span></td><td data-label="Billing">Auto-renews monthly until cancelled</td></tr>
+        <tr><td data-label="Plan">Annual</td><td data-label="Price (US)"><span class="fill">$29.99</span></td><td data-label="Billing">Auto-renews yearly until cancelled</td></tr>
+      </table>
+    </div>
+    <ul>
+      <li><strong>Payment and taxes.</strong> Payment is charged to your Apple ID or Google Play account when you confirm the purchase. Apple or Google is responsible for charging you, calculating any taxes, and showing you the final price in your currency before you confirm.</li>
+      <li><strong>Free trial.</strong> We may offer a free trial of Premium to new subscribers. When one is offered, its length is shown in the app and by Apple or Google before you confirm. Apple or Google decides who is eligible (generally one free trial per Apple ID or Google account, and not if that account has used one for this app before). <strong>Unless you cancel at least 24 hours before the trial ends, the trial converts automatically into the paid plan you chose, and your Apple ID or Google Play account is charged the price shown when you started the trial.</strong> You can cancel during the trial in your Apple ID or Google Play subscription settings; if you cancel, Premium generally ends when the trial ends. Apple and Google run trials, eligibility, and billing; we do not. We may change, shorten, or end a free trial offer for new sign-ups at any time; this does not affect a trial you have already started.</li>
+      <li><strong>Automatic renewal.</strong> Subscriptions <strong>renew automatically</strong> unless you turn off auto-renew in your Apple ID or Google Play account settings at least 24 hours before the end of the current period. Renewals, billing, and cancellations are handled by Apple or Google, not by us. Your account is charged for the renewal within 24 hours before the current period ends.</li>
+      <li><strong>How to cancel.</strong> There is no cancel button inside the app, because subscriptions are billed and managed by Apple or Google, not by us. To cancel, turn off auto-renew in your Apple ID (App Store) or Google Play subscription settings. Cancelling stops future renewals only — it does not end your subscription immediately, and you keep Premium until the end of the period you have already paid for. If you do not cancel, your subscription renews automatically. Deleting the app does not cancel your subscription.</li>
+      <li><strong>Switching plans.</strong> You can switch between Monthly and Annual on the app's "Your plan" screen. A switch takes effect at your next renewal; until then you keep your current plan.</li>
+      <li><strong>Restoring Premium.</strong> If you reinstall the app or use a new device, tap "Restore Purchases" in the app while signed in with the same Apple ID or Google account you subscribed with. We have no user accounts of our own, so we cannot look up, restore, transfer, or extend a subscription for you.</li>
+      <li><strong>Refunds.</strong> Refunds are handled according to Apple's and Google's own refund policies. Refund requests must be made to Apple or Google; we do not process refunds directly and generally cannot override their decisions.</li>
+      <li><strong>Price changes.</strong> Prices may change. If we change a subscription price, Apple or Google will notify you as their rules require, and in some cases ask for your consent. Any change applies only to future billing periods, never to a period you have already paid for, and you can cancel in your Apple ID or Google Play settings before a new price takes effect.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">6</span>Acceptable use</h2>
+    <p>You agree not to: reverse-engineer or tamper with the app to bypass paywalls, ad delivery, or licensing; use automated tools (bots, scripts) to interact with the app; interfere with the app's operation or other users' ability to use it; change your device's date or clock, or copy, share, or spoof purchase records, to get extra rounds or Premium features without paying; or use the app for any unlawful purpose.</p>
+    <p><strong>What you share.</strong> When you share a score, a picture or any other content from the app, you choose where it goes and you are responsible for it. Sharing uses your device's share sheet (run by Apple, or by Google and your device maker on Android) and whatever app you pick, under their terms.</p>
+    <p><strong>Leaderboards.</strong> Leaderboards are optional and provided by Apple Game Center (and, where offered, Google Play Games) under Apple's and Google's own terms; you need an account with them to take part, and your use of those services is between you and Apple or Google. Scores must come from your own normal play: no automated tools, modified apps, changed device clocks, shared accounts or other tricks. We may, without notice, hide or remove any score or player we believe is not genuine, and we may reset, change, suspend or remove any leaderboard at any time. Rankings are for fun only: they are not a contest, competition, sweepstakes or game of chance, and no prize, reward or other benefit is offered or owed for any position. Scores may be delayed, missing or not recorded (for example when you are offline or a third-party service is unavailable), and we do not guarantee that any ranking is complete or accurate. Player nicknames, profile pictures and anything else other players show on a leaderboard are chosen by them and controlled by Apple or Google, not by us; we are not responsible for that content. By taking part, you understand that your nickname and scores may be visible to other players.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">7</span>Intellectual property</h2>
+    <p>The app, including its design, code, puzzle content, and branding, is owned by us or our licensors and protected by intellectual property laws. Nothing in these Terms transfers any ownership to you beyond the limited license in Section 3.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">8</span>Disclaimer of warranties</h2>
+    <p>The app is provided <strong>"as is" and "as available,"</strong> without warranties of any kind, express or implied, including merchantability, fitness for a particular purpose, and non-infringement. We do not guarantee the app will be uninterrupted, error-free, or secure. We also do not guarantee the availability or performance of services run by third parties, such as ads, purchase processing, subscription verification, and leaderboards (see Section 17).</p>
+    <p><strong>Themes and custom colors.</strong> The app lets you choose a ready-made color scheme, a light or dark look, or your own background, button and text colors. You choose them at your own discretion. Some color combinations can be hard to read or uncomfortable to look at; if that happens, use "Reset to Original" on the Your colors page in Settings &gt; Themes. To the extent permitted by law, we are not responsible for any discomfort, eye strain, difficulty reading, or any other issue caused by colors you choose. Pictures inside puzzles (shapes, emoji, chess pieces) always keep their own colors.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">9</span>Limitation of liability</h2>
+    <p>To the maximum extent permitted by law, we are not liable for any indirect, incidental, special, consequential, exemplary, or punitive damages, or any loss of data, profits, or goodwill, arising from your use of (or inability to use) the app, even if we have been advised of the possibility of such damages. Our total liability for any claim relating to the app will not exceed the greater of (a) the amount you paid us in the 12 months before the claim arose, or (b) <span class="fill">$20</span>. Some jurisdictions do not allow the exclusion or limitation of certain damages, so parts of this section may not apply to you.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">10</span>Indemnification</h2>
+    <p>You agree to defend, indemnify, and hold us (and our officers, contractors, and licensors) harmless from any claim, liability, damage, loss, or expense (including reasonable attorneys' fees) arising out of or related to: your violation of these Terms; your misuse of the app; or your violation of any law or the rights of a third party.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">11</span>Dispute resolution and binding arbitration</h2>
+    <p><strong>Please read this section carefully — it affects your legal rights and requires most disputes to be resolved through individual arbitration rather than in court.</strong></p>
+    <h3>Informal resolution first</h3>
+    <p>Before filing any claim, you agree to first contact us at the email address in Section 18 (Contact us) and describe the dispute so we can try to resolve it informally. Most concerns can be resolved this way.</p>
+    <h3>Agreement to arbitrate</h3>
+    <p>If a dispute isn't resolved informally within 60 days, you and we agree that any dispute, claim, or controversy arising out of or relating to these Terms or the app will be resolved by <strong>binding, individual arbitration</strong> administered by the American Arbitration Association (AAA) under its Consumer Arbitration Rules, rather than in court, except that either party may bring an individual claim in small claims court instead.</p>
+    <div class="warn">
+      <p><strong>Class action waiver.</strong> You and we each agree that any arbitration or claim will be conducted only on an individual basis and not as a class, consolidated, or representative action. Neither an arbitrator nor a court may consolidate more than one person's claims. If this class-action-waiver provision is found unenforceable, then the entirety of this arbitration section will be null and void, and the dispute will proceed in court instead.</p>
+    </div>
+    <h3>Jury trial waiver</h3>
+    <p>To the extent a dispute proceeds in court rather than arbitration, you and we each waive any right to a jury trial for that dispute.</p>
+    <h3>Opting out</h3>
+    <p>You may opt out of this arbitration agreement by emailing us at the address in Section 18 (Contact us) with your name and a clear statement that you wish to opt out, within <strong>30 days</strong> of first accepting these Terms. If you opt out, neither you nor we are bound by the arbitration or class-action-waiver provisions above, and disputes will be resolved in the courts described in Section 14.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">12</span>Termination</h2>
+    <p>If you violate these Terms, your license to use the app ends automatically, and you must stop using the app and delete it. We may also report violations to Apple or Google. You may stop using the app and uninstall it at any time; this does not automatically cancel an active subscription, which must be cancelled through your Apple ID or Google Play account. Sections that by their nature should survive termination (including Sections 7-11 and 15-17) will survive.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">13</span>Changes to these Terms</h2>
+    <p>We may update these Terms as the app evolves. Updated Terms apply from the date they are posted on this page, shown by the "Last updated" date above, and we will make reasonable efforts to mention material changes in an app update's release notes. Your continued use of the app after updated Terms are posted means you accept them; if you do not agree, stop using the app and delete it. Updated Terms do not change the price or length of a subscription period you have already paid for.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">14</span>Governing law</h2>
+    <p>These Terms are governed by the laws of <span class="fill">North Carolina, United States</span>, without regard to conflict-of-law principles, except where applicable consumer protection law requires otherwise. Subject to Section 11 (Arbitration), any dispute not subject to arbitration will be brought exclusively in the state or federal courts located in <span class="fill">North Carolina</span>, and you consent to personal jurisdiction there.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">15</span>Apple App Store additional terms</h2>
+    <p>If you downloaded the app from Apple's App Store, the following additional terms apply and take precedence over any conflicting term above with respect to Apple only:</p>
+    <ul>
+      <li>This agreement is between you and us only, not Apple, and Apple has no responsibility for the app or its content.</li>
+      <li>The license granted to you is limited to a non-transferable right to use the app on Apple-branded products you own or control, as permitted by the App Store's Usage Rules.</li>
+      <li>We, not Apple, are solely responsible for providing any maintenance and support for the app, to the extent required by these Terms; Apple has no obligation to furnish any maintenance or support services for the app.</li>
+      <li>In the event of any failure of the app to conform to an applicable warranty, you may notify Apple, and Apple will refund the purchase price (if any) for the app to you; to the maximum extent permitted by law, Apple has no other warranty obligation with respect to the app, and any other claims relating to the app's failure to meet a warranty are our sole responsibility.</li>
+      <li>We, not Apple, are responsible for addressing any claims relating to the app or your possession/use of it, including product liability claims, legal or regulatory compliance claims, and consumer protection claims.</li>
+      <li>If a third party claims the app infringes their intellectual property rights, we, not Apple, are solely responsible for the investigation, defense, settlement, and discharge of that claim.</li>
+      <li>You must comply with the Section 1 eligibility and export-compliance representations above, and with any applicable third-party terms of agreement (for example, your device manufacturer's or wireless carrier's terms) when using the app.</li>
+      <li>Any questions, complaints, or claims about the app may be directed to us at the email address in Section 18 (Contact us).</li>
+      <li>Apple and Apple's subsidiaries are third-party beneficiaries of these Terms, and upon your acceptance, Apple has the right (and will be deemed to have accepted the right) to enforce these Terms against you as a third-party beneficiary.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">16</span>General terms</h2>
+    <p><strong>Severability.</strong> If any provision of these Terms is found unenforceable, the remaining provisions remain in full effect, and the unenforceable provision will be interpreted to best reflect its original intent.</p>
+    <p><strong>No waiver.</strong> Our failure to enforce any provision is not a waiver of our right to enforce it later.</p>
+    <p><strong>Entire agreement.</strong> These Terms (together with the Privacy Policy) are the entire agreement between you and us regarding the app, and supersede any prior agreements on the subject.</p>
+    <p><strong>Assignment.</strong> You may not assign or transfer these Terms without our written consent. We may assign these Terms without restriction, including in connection with a merger, acquisition, or sale of assets.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">17</span>Who is responsible for what</h2>
+    <p>Several companies are involved in the app. To be clear about who does what:</p>
+    <div class="tablewrap">
+      <table>
+        <tr><th>Who</th><th>Responsible for</th></tr>
+        <tr><td data-label="Who"><strong>The developer of 60 Second Puzzles</strong></td><td data-label="Responsible for">The puzzles and the app's functionality; bug fixes and support by email (on a reasonable-efforts basis); these Terms and our Privacy Policy; deciding Premium's price and features; the small amount of data the app stores on your device.</td></tr>
+        <tr><td data-label="Who"><strong>Apple</strong> (App Store) / <strong>Google</strong> (Google Play)</td><td data-label="Responsible for">Distributing the app and its updates; your Apple ID or Google account; taking payment and calculating taxes; renewing, managing, and cancelling subscriptions; refunds; sending price-change notices and collecting consent to price increases where required; Family Sharing, if applicable; their own privacy practices. Also run by them, not by us: the rating prompt and any ratings or reviews you leave; the share sheet; the haptics (vibration) system, which follows your device's settings; the tracking-permission prompt (iPhone and iPad); device backups; and the aggregated statistics and crash reports they give developers.</td></tr>
+        <tr><td data-label="Who"><strong>Google AdMob</strong> and its advertising partners</td><td data-label="Responsible for">Choosing and serving ads and their content; ad-consent and tracking prompts and ad personalization; their own data practices.</td></tr>
+        <tr><td data-label="Who"><strong>Apple Game Center</strong> (and Google Play Games, where offered)</td><td data-label="Responsible for">Hosting the optional leaderboards; your player account, nickname and profile; who can see your scores; moderating player names and profiles; their own data practices.</td></tr>
+        <tr><td data-label="Who"><strong>Our subscription provider</strong></td><td data-label="Responsible for">Confirming your subscription status with Apple or Google on our behalf; its own data practices.</td></tr>
+        <tr><td data-label="Who"><strong>You</strong></td><td data-label="Responsible for">Keeping your device and account secure; cancelling before renewal if you do not want to renew; tapping "Restore Purchases" when you change devices; following these Terms; being at least 13 years old.</td></tr>
+      </table>
+    </div>
+    <p>Apple and Google are not parties to these Terms (except as described in Section 15 for Apple), have no obligation to provide support for the app, and are not responsible for its content. To the extent permitted by law, we are not responsible for the acts or omissions of Apple, Google, AdMob, Apple Game Center or Google Play Games, or our subscription provider, or for problems with billing, refunds, cancellations, price-change notices, ad content, leaderboards, or player names and profiles that those companies control.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">18</span>Contact us</h2>
+    <p>Questions about these Terms? MailTo: <a href="mailto:support@60secondpuzzles.com?subject=60%20Second%20Puzzles%20support">60 Second Support</a>.</p>
+  </section>
+
+  <footer>60 Second Puzzles — Terms of Use</footer>
+</div>
+
+
+</body>
+</html>

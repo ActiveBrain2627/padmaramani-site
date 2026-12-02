@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<title>Privacy Policy</title>
+<link rel="icon" href="icon.png?v=108b">
+<link rel="apple-touch-icon" href="icon.png?v=108b">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+
+  :root {
+    --bg: #FCF9F2;
+    --surface: #FFFFFF;
+    --text: #1E2B28;
+    --text-muted: #5A6B67;
+    --accent: #23807A;
+    --accent-soft: #E3F1EF;
+    --border: #E6E1D6;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #102D32;
+    --surface: #173A40;
+    --text: #F4F1E8;
+    --text-muted: #9DB5B1;
+    --accent: #46C4B8;
+    --accent-soft: #173F43;
+    --border: #25484D;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #102D32;
+    --surface: #173A40;
+    --text: #F4F1E8;
+    --text-muted: #9DB5B1;
+    --accent: #46C4B8;
+    --accent-soft: #173F43;
+    --border: #25484D;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Nunito', system-ui, sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+
+  .masthead {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding-bottom: 28px;
+    margin-bottom: 40px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .eyebrow {
+    font-family: 'Nunito', system-ui, sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+
+  h1 {
+    font-family: 'Nunito', system-ui, sans-serif;
+    font-weight: 700;
+    font-size: 2.1rem;
+    margin: 4px 0 0;
+    text-wrap: balance;
+  }
+
+  .meta {
+    font-family: 'Nunito', system-ui, sans-serif;
+    font-size: 12.5px;
+    color: var(--text-muted);
+    margin-top: 4px;
+  }
+
+  .lede {
+    font-size: 1.05rem;
+    color: var(--text-muted);
+    margin: 24px 0 0;
+    max-width: 60ch;
+  }
+
+  section {
+    margin-top: 40px;
+  }
+
+  .num {
+    font-family: 'Nunito', system-ui, sans-serif;
+    font-size: 13px;
+    color: var(--accent);
+    letter-spacing: 0.04em;
+  }
+
+  h2 {
+    font-family: 'Nunito', system-ui, sans-serif;
+    font-weight: 600;
+    font-size: 1.35rem;
+    margin: 2px 0 12px;
+    padding-left: 8px;
+    border-left: 3px solid var(--accent);
+  }
+
+  h2 .num { display: block; margin-bottom: 2px; }
+
+  p { margin: 0 0 14px; max-width: 65ch; }
+  p:last-child { margin-bottom: 0; }
+
+  ul { margin: 0 0 14px; padding-left: 22px; max-width: 65ch; }
+  li { margin-bottom: 6px; }
+
+  strong { color: var(--text); font-weight: 600; }
+
+  .callout {
+    background: var(--accent-soft);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 18px;
+    margin: 18px 0;
+    font-size: 0.95rem;
+  }
+  .callout p { margin: 0; max-width: none; }
+
+  .fill { font-weight: 700; }
+
+  footer {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 13px;
+  }
+
+  a { color: var(--accent); }
+
+  @media (max-width: 480px) {
+    h1 { font-size: 1.7rem; }
+  }
+  .masthead { align-items: center; text-align: center; }
+  .brand { font-family: 'Nunito', system-ui, sans-serif; font-weight: 700; font-size: 34px; line-height: 1.2; color: var(--text); margin: 0 0 10px; }
+
+  .tablewrap { margin: 18px 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.92rem; line-height: 1.5; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+  th { background: var(--accent-soft); font-weight: 700; }
+  tr:last-child td { border-bottom: none; }
+  @media (max-width: 560px) {
+    table, tbody, tr, td { display: block; width: 100%; }
+    table { border: none; background: none; }
+    tr:first-child { display: none; }
+    tr { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; margin: 0 0 10px; padding: 4px 0; }
+    td { border-bottom: none; padding: 4px 14px; }
+    td::before { content: attr(data-label); display: block; font-size: 0.78rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.04em; }
+  }
+  .app-icon { display: block; width: 128px; height: 128px; margin: 0 auto 2px; }
+  /* Same size as the app's Home icon: 128 pt, 96 pt on short phones (BrandMark.tsx useIconPx). */
+  @media (max-height: 739px) { .app-icon { width: 96px; height: 96px; } }
+</style>
+
+</head>
+<body>
+<div class="wrap">
+  <div class="masthead">
+    <img class="app-icon" src="icon.png?v=108b" width="128" height="128" alt="60 Second Puzzles app icon">
+    <span class="brand">60 Second Puzzles</span>
+    <h1>Privacy Policy</h1>
+    <div class="meta">Effective date: <span class="fill">September 4, 2026</span> &nbsp;·&nbsp; Last updated: <span class="fill">December 2, 2026</span></div>
+  </div>
+
+  <p class="lede">This policy explains what information 60 Second Puzzles collects, why, and what choices you have. We built this app to work with as little data as possible — most of what makes the app function stays on your device. In this policy, "we," "us," and "our" mean the developer or developers of 60 Second Puzzles, as identified on the app's listing in the Apple App Store or Google Play.</p>
+
+  <section>
+    <h2><span class="num">1</span>Who this app is for</h2>
+    <p>60 Second Puzzles is intended for a general audience aged <strong>13 and older</strong>. It is not directed at children under 13, and we do not knowingly collect personal information from anyone under 13, and the ads shown in the app are not designed for children. If you believe a child under 13 has provided us information, contact us using the email address in Section 11 (Contact us) and we will delete it.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">2</span>Information we collect directly</h2>
+    <p>60 Second Puzzles does not require an account, login, or sign-up to use. We do not ask for your name, email address, or any personal identifier to play.</p>
+    <p>The app stores a small amount of information <strong>only on your device</strong>, using standard on-device storage: your best score; how many rounds you have played today and how many bonus rounds you have earned (for the daily limits); a count of your correct answers for each puzzle type (used to unlock new puzzle variations); your Progress (how many puzzles you solved on each of the last 14 days, lifetime totals of rounds, questions and correct answers, milestones, and whether you have won at the hardest level); your day streak, best streak and the date you last played; your score and date for Today's Daily Challenge; your leaderboard choices and a saved list of which boards have players; the time of the last rating request; whether Premium is active; which puzzle types you chose to play; the theme, light or dark look and any custom colors you picked in Themes; whether Holiday greetings are on; details of your current subscription plan (which plan, when it renews or expires, whether it will renew, and any pending plan switch); and a short support log (the last 80 lines: the app version, your device type, your plan and store status, product names, response times and an anonymous purchase ID, with no name, email or payment details), which leaves your phone only if you choose to share it. Holiday greetings use your phone's region setting, read on the device, to decide which holiday (if any) to mention; it is not sent anywhere. This information is not linked to your name or identity, and we do not receive, see, or store it on any server we control. If you delete the app, this data is deleted with it. Your device's own backup features (such as iCloud or Google backup) may back up app data under your device settings; we do not control those.</p>
+    <p>As of the date above, the app does not include any analytics or crash-reporting tools of our own. Apple and Google do send us aggregated statistics and crash reports, as described in Section 3. If we add any tool of our own, we will update this policy.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">3</span>Information collected by third-party services</h2>
+    <p>To keep the free version of the app running and to handle subscriptions, the app includes third-party services that may collect limited technical information as described below. We do not control these services' data practices — each operates under its own privacy policy, linked below where available.</p>
+    <p>To be upfront: several parts of the app are run by Apple on iPhone and iPad (and by Google on Android), not by us. We rely on them because they are built into your device and its app store, and they do these jobs well. Each one is listed below, with what it does and whose rules apply.</p>
+    <ul>
+      <li><strong>Google AdMob</strong> — shows full-screen and rewarded video ads in the free version of the app. AdMob (Google) may collect and use your IP address, device and advertising identifiers (on iOS, the advertising identifier only if you allow tracking), general device information, approximate (coarse) location derived from your IP address, crash and performance data from its ad software, and information about how you interact with ads and the app (such as taps and video views), to serve, measure, and personalize ads where permitted, to improve its ad service, and to prevent fraud. The app itself never asks for your location. Google's consent tool asks for your permission where required, and on iOS the app shows Apple's tracking-permission prompt. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://support.google.com/admob/answer/6128543">AdMob's data disclosure</a>.</li>
+      <li><strong>Subscription management service</strong> — a third-party provider confirms your subscription status on our behalf across the App Store and Google Play, including whether a free trial is active, and the app asks Apple or Google (not us) whether your account can still start a free trial. It receives an anonymous app user ID that it generates, purchase and transaction data from Apple or Google, and basic technical information (such as your device and app version and IP address). We do not give it your name, email address, or any other identifier, and it does not receive your payment card details.</li>
+      <li><strong>Apple Game Center (optional leaderboards)</strong> — leaderboards are optional and off until you open them yourself (from Settings or after a round). If you choose to use them, the app sends your score for each round (the number of puzzles you solved) to Game Center, linked to your Game Center player profile, and reads back how many players a board has and your rank. Other players can see your Game Center nickname and scores on the boards. Your Game Center account is run by Apple under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. The app itself does not read your Game Center identity, and nothing about your Game Center account is sent to us or stored by us; we never receive your Apple ID, real name, contact details or the scores linked to your profile. Apple decides how Game Center data is stored, shown and protected, and it may apply its own age and account rules. On Android, the same would apply to Google Play Games once leaderboards are offered there.</li>
+      <li><strong>Apple's rating prompt</strong> (Google Play's in-app review on Android) — after a new best score, the app may ask Apple to show its standard "Enjoying the app?" rating window. Apple runs that window and decides whether and how often it appears. Any rating or review you leave goes to Apple and is shown on the App Store under Apple's terms; the app is not told whether you rated it or what you wrote.</li>
+      <li><strong>The share sheet</strong> — when you share your score, your progress, your Daily Challenge result or the support log, the app hands a picture, the App Store link or text to your device's built-in share sheet, run by Apple on iPhone and iPad (by Google and your device maker on Android). You choose where it goes, and it is then handled by that app or person under their own terms. Nothing is sent to us unless you choose to send it to us.</li>
+      <li><strong>Your phone's haptics (vibration)</strong> — in the last seconds of a round the app asks your device's own haptics system (Apple's on iPhone, Android's on Android phones) to play a short, light vibration. No information is collected or sent for this. It follows your device's settings: with haptics or vibration turned off, nothing plays.</li>
+      <li><strong>Statistics and crash reports from Apple and Google</strong> — Apple and Google give every developer aggregated reports, such as downloads, sales, subscriptions and, if you have allowed your device to share analytics with app developers, anonymous usage statistics and crash reports. These reports do not tell us who you are. We use them only to understand how the app is doing and to fix problems.</li>
+      <li><strong>Apple App Store / Google Play</strong> — distribute the app and its updates, take all payments, and run subscriptions (renewals, cancellations, refunds and Restore Purchases) under their own policies. We never see or store your payment card information.</li>
+    </ul>
+    <div class="tablewrap">
+      <table>
+        <tr><th>Data</th><th>Who handles it</th><th>Where to manage it</th></tr>
+        <tr><td data-label="Data">Best score, daily counters, per-puzzle counters, Progress, streaks, Daily Challenge result, your chosen puzzle types, Themes choices, Holiday greetings setting, support log, plan details cached on your device</td><td data-label="Who handles it">Only your device (we never receive it)</td><td data-label="Where to manage it">Delete the app</td></tr>
+        <tr><td data-label="Data">Advertising identifiers, ad interactions, approximate location from IP address, ad crash and performance data</td><td data-label="Who handles it">Google AdMob</td><td data-label="Where to manage it">Device ad settings (Section 6); Google's controls</td></tr>
+        <tr><td data-label="Data">Subscription status and purchase records (including free-trial status)</td><td data-label="Who handles it">Our subscription provider, Apple, Google</td><td data-label="Where to manage it">Their privacy policies; your Apple ID / Google account</td></tr>
+        <tr><td data-label="Data">Leaderboard scores and your Game Center nickname (only if you use leaderboards)</td><td data-label="Who handles it">Apple Game Center</td><td data-label="Where to manage it">Settings → Game Center on your device</td></tr>
+        <tr><td data-label="Data">Ratings and reviews you leave</td><td data-label="Who handles it">Apple / Google</td><td data-label="Where to manage it">Your App Store or Google Play account</td></tr>
+        <tr><td data-label="Data">Pictures and text you choose to share</td><td data-label="Who handles it">The app or person you share them with</td><td data-label="Where to manage it">That app or service</td></tr>
+        <tr><td data-label="Data">Anonymous usage statistics and crash reports</td><td data-label="Who handles it">Apple / Google (aggregated reports to us)</td><td data-label="Where to manage it">Your device's analytics-sharing setting (Section 6)</td></tr>
+        <tr><td data-label="Data">Payment details</td><td data-label="Who handles it">Apple / Google only</td><td data-label="Where to manage it">Your Apple ID / Google account</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="num">4</span>Legal basis for processing (where applicable law requires one)</h2>
+    <p>Where the law of your country requires a legal basis for processing your information (for example in the EEA or UK), the bases we rely on are: your <strong>consent</strong> (for personalized advertising, collected through Google's consent tool where required — you may withdraw it at any time; see Section 6); <strong>performance of a contract</strong> (confirming your subscription so you get what you paid for); and our <strong>legitimate interests</strong> (operating the app and preventing fraud).</p>
+  </section>
+
+  <section>
+    <h2><span class="num">5</span>Data retention</h2>
+    <p>We do not operate servers that store your personal data, so there is nothing for us to retain or delete on request; if a request concerns data held by a third party, we will point you to that provider. Gameplay data lives only on your device for as long as the app is installed. Data held by AdMob, our subscription provider, Apple, and Google is retained under each provider's own retention policy, described in Section 3.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">6</span>Your choices</h2>
+    <ul>
+      <li><strong>Ad personalization</strong> — on iOS, you can decline Apple's tracking prompt or change it later in Settings → Privacy &amp; Security → Tracking. On Android, you can reset your advertising ID or opt out of ad personalization in your device settings (typically Settings → Privacy → Ads; exact steps vary by device). Where Google's consent form is shown, choose the options you prefer. The app does not currently include its own button for reopening that form.</li>
+      <li><strong>Subscription management</strong> — manage or cancel a subscription any time through your Apple ID or Google Play account settings, not through us directly.</li>
+      <li><strong>Statistics shared with developers</strong> — on iPhone and iPad, turn off Settings → Privacy &amp; Security → Analytics &amp; Improvements → Share With App Developers; on Android, use your device's usage-and-diagnostics setting.</li>
+      <li><strong>Leaderboards</strong> — the app plays the same without them. To stop sending scores, sign out of Game Center (Settings → Game Center); to change who sees your nickname and scores, or to remove your Game Center data, use Apple's Game Center settings.</li>
+      <li><strong>Deleting your data</strong> — see the steps directly below.</li>
+    </ul>
+
+    <h3 id="delete-your-data" style="margin-top:1.4em;">How to delete your data</h3>
+    <ol>
+      <li><strong>Data on your phone</strong> (best score, daily counters, progress, streaks, Daily Challenge result, support log, Premium status): delete the app. This erases it, and we cannot recover it because we never receive it.</li>
+      <li><strong>Purchase record</strong> (an anonymous ID and transaction history held by our subscription provider): email us at the address in Section 11 (Contact us) with the subject line <em>Delete my data</em>. We will delete the record and reply within the time required by applicable law. Deleting a purchase record does not cancel a subscription; cancel that in your Apple ID or Google Play account settings.</li>
+      <li><strong>Advertising identifier</strong> (held by Google and Apple, not by us): reset or delete it in your phone's settings (Android: Settings → Privacy → Ads; iOS: Settings → Privacy &amp; Security → Tracking).</li>
+    </ol>
+    <p>There is no server-side account for us to delete. Data held by Google, Apple, or Google Play is governed by their own policies.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">7</span>Your rights (GDPR / CCPA and similar laws)</h2>
+    <p>Depending on where you live, you may have the right to: <strong>access</strong> the personal information associated with you; <strong>correct</strong> inaccurate information; <strong>request deletion</strong>; <strong>object to or restrict</strong> certain processing; <strong>data portability</strong>; and <strong>withdraw consent</strong> at any time (for processing based on consent, such as personalized ads). Because we hold no personal account data ourselves, most such requests will be minimal for us to fulfill directly, but you can still reach us at the email address in Section 11 (Contact us) with any request, and we will respond within the timeframe required by applicable law. For data held by Google, our subscription provider, Apple, or Google Play, you will need to contact that provider. You also have the right to lodge a complaint with your local data protection authority.</p>
+    <p><strong>California residents:</strong> we do not sell your personal information for money. Our ad provider (AdMob) may use advertising identifiers to show and measure ads, which some laws treat as "sharing" or "sale." The app does not currently offer its own opt-out control for this; you can limit it with the device controls described in Section 6. You may also email us and we will respond, although we cannot change what third parties collect on their own.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">8</span>International data transfers</h2>
+    <p>We're based in the United States, and our third-party providers (AdMob, our subscription provider, Apple, Google) may process data on servers located outside your country, including in the United States. Where required, these providers rely on legal safeguards such as Standard Contractual Clauses for such transfers — see each provider's own privacy policy (Section 3) for details.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">9</span>Data security</h2>
+    <p>We do not operate servers that receive your personal data from the app. The small amount of data the app stores on your device relies on your device's own security features. No method of electronic storage or transmission is 100% secure. Data processed by our third-party providers (AdMob, our subscription provider, Apple, Google) is subject to their own security practices.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">10</span>Changes to this policy</h2>
+    <p>We may update this policy as the app changes — for example, when we add new features or third-party services. We'll update the "Last updated" date above when we do. If a change is material, we'll make reasonable efforts to give you more notice (for example, in an app update's release notes or on this page). Continued use of the app after a change means you accept the updated policy.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">11</span>Contact us</h2>
+    <p>Questions about this policy or your data? MailTo: <a href="mailto:support@60secondpuzzles.com?subject=60%20Second%20Puzzles%20support">60 Second Support</a> (<span class="fill">support@60secondpuzzles.com</span>).</p>
+  </section>
+
+  <footer>60 Second Puzzles — Privacy Policy</footer>
+</div>
+
+
+</body>
+</html>
