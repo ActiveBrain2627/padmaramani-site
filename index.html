@@ -22,7 +22,7 @@ p{color:var(--muted);margin-top:12px;max-width:80ch;margin-left:auto;margin-righ
 .hero{text-align:center} .hero p{margin-left:auto;margin-right:auto;font-size:19px}
 .hero>svg{width:132px;height:150px;margin-bottom:20px}
 .rule{width:64px;height:3px;border-radius:3px;background:var(--gold);margin:18px auto 0} .hero .rule{margin-left:auto;margin-right:auto}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:32px}
+.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;margin-top:32px} .grid>.card{flex:1 1 240px;max-width:360px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;border-top:3px solid var(--blue)}
 .card:nth-child(2){border-top-color:var(--rose)} .card:nth-child(3){border-top-color:var(--gold)}
 .btn{display:inline-block;margin-top:24px;padding:12px 24px;border-radius:999px;background:var(--blue);color:var(--bg);text-decoration:none;font-weight:600}
@@ -52,8 +52,8 @@ footer{border-top:1px solid var(--line);font-size:14px;color:var(--muted);paddin
 <p class="quote">To create with care, to keep curiosity alive, and to cheer on everyone who is learning to stand&nbsp;on&nbsp;their&nbsp;own.</p>
 <p>That is the spirit we hope to carry into&nbsp;everything&nbsp;we&nbsp;make.</p>
 <div class="symbol"><svg class="" viewBox="10 4 180 196" role="img" aria-label="PadmaRamani symbol"><circle cx="100" cy="28" r="20" fill="var(--blue)"/><path d="M92,54 C97,54 103,54 108,54 L108,72.5 C103,72 97,72 92,72.5Z" fill="var(--blue)"/><path d="M96,54 C46,54 14,90 14,124 C14,164 48,190 94,196 C60,174 42,150 42,122 C42,94 62,76 96,72Z" fill="var(--blue)"/><g transform="translate(200,0) scale(-1,1)"><path d="M96,54 C46,54 14,90 14,124 C14,164 48,190 94,196 C60,174 42,150 42,122 C42,94 62,76 96,72Z" fill="var(--blue)"/></g><circle cx="100" cy="94" r="16" fill="var(--gold)"/><path d="M66,110 C78,128 122,128 134,110 C140,144 124,166 100,180 C76,166 60,144 66,110Z" fill="var(--gold)"/><g transform="translate(100,147) scale(.72)"><path d="M0,-6 C-9,-15 -21,-16 -29,-12 L-29,13 C-20,9 -9,10 0,19 C9,10 20,9 29,13 L29,-12 C21,-16 9,-15 0,-6Z" fill="#ffffff" stroke="var(--rose)" stroke-width="3" stroke-linejoin="round"/><path d="M0,-6 L0,19" stroke="var(--rose)" stroke-width="2.5"/></g></svg><h2>Our symbol</h2><div class="rule"></div>
-<div class="grid"><div class="card"><h3>The embrace</h3><p>One sister circles the other from above, a shelter&nbsp;made&nbsp;of&nbsp;affection.</p></div>
-<div class="card"><h3>The book</h3><p>Held close by the sister within: learning that begins where someone&nbsp;feels&nbsp;cared&nbsp;for.</p></div>
+<div class="grid"><div class="card"><h3>The embrace</h3><p>The big sister circles the little one from above, a shelter&nbsp;made&nbsp;of&nbsp;affection.</p></div>
+<div class="card"><h3>The book</h3><p>Held close by the little sister: learning that begins where someone&nbsp;feels&nbsp;cared&nbsp;for.</p></div>
 <div class="card"><h3>The colours</h3><p>Blue for steadiness, marigold for warmth and lotus rose for the&nbsp;joy&nbsp;of&nbsp;learning.</p></div></div></div></section>
 <section class="view" id="v-work"><h1>What we do</h1><div class="rule"></div>
 <p>We design, build and look after&nbsp;our&nbsp;own&nbsp;apps.</p>
