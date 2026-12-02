@@ -10,8 +10,9 @@ body{background:var(--bg);color:var(--ink);font:17px/1.65 -apple-system,BlinkMac
 .wrap{width:100%;max-width:920px;margin:0 auto;padding:0 20px}
 header{border-bottom:1px solid var(--line)}
 header .wrap{display:flex;flex-direction:column;align-items:center;gap:10px;padding-top:16px;padding-bottom:16px}
-.brand{display:flex;align-items:center;gap:10px;font:24px Georgia,serif;color:var(--ink);text-decoration:none}
-.brand svg{width:34px;height:38px}
+.brand{display:flex;align-items:center;gap:14px;font:48px/1.2 Georgia,serif;color:var(--ink);text-decoration:none}
+.brand svg{width:68px;height:74px} .brand sup{font-size:.3em}
+.view h1{font-size:34px} .view .hero h1,.hero h1{font-size:36px}
 nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px}
 nav a{padding:6px 12px;border-radius:999px;color:var(--muted);text-decoration:none;font-size:15px}
 nav a:hover,nav a.on{background:var(--tint);color:var(--ink)}
@@ -40,6 +41,7 @@ sup{font-size:.45em;margin-left:2px;line-height:0}
 .get{display:flex;justify-content:center;align-items:flex-start;gap:22px;margin-top:24px} .get>.badge{margin-top:21px} .get figure{text-align:center;font-size:12px;color:var(--muted);white-space:nowrap} .product .get figure img{width:96px;height:96px;border-radius:8px;border:1px solid var(--line);display:block;margin:0 auto 4px;background:#fff;padding:4px;image-rendering:pixelated}
 .badge{display:inline-block;line-height:0} .product .badge img{width:162px;height:54px;border-radius:0}
 .press{display:inline-block;margin-top:18px;padding:10px 26px;border:2px solid var(--blue);border-radius:999px;color:var(--blue);font-weight:600;text-decoration:none}
+@media (max-width:480px){.brand{font-size:34px;gap:10px} .brand svg{width:50px;height:55px} .view h1,.hero h1{font-size:28px}}
 .view p.credit{font-size:11px;margin-top:18px;opacity:.8}
 .symbol{margin-top:56px;padding-top:40px;border-top:1px solid var(--line)} .symbol>svg{width:120px;height:136px;margin-bottom:12px}
 @media (max-width:480px){nav{width:100%;gap:0}nav a{padding:5px 7px;font-size:13px;white-space:nowrap}h1{font-size:32px}}
