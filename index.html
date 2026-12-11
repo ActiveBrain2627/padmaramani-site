@@ -56,7 +56,7 @@ sup{font-size:.45em;margin-left:2px;line-height:0}
 footer{border-top:1px solid var(--line);font-size:14px;color:var(--muted);padding:22px 0;text-align:center}
 </style></head><body>
 <header><div class="wrap"><a class="brand" href="#home"><svg class="" viewBox="10 4 180 196" role="img" aria-label="PadmaRamani symbol"><circle cx="100" cy="28" r="20" fill="var(--blue)"/><path d="M92,54 C97,54 103,54 108,54 L108,72.5 C103,72 97,72 92,72.5Z" fill="var(--blue)"/><path d="M96,54 C46,54 14,90 14,124 C14,164 48,190 94,196 C60,174 42,150 42,122 C42,94 62,76 96,72Z" fill="var(--blue)"/><g transform="translate(200,0) scale(-1,1)"><path d="M96,54 C46,54 14,90 14,124 C14,164 48,190 94,196 C60,174 42,150 42,122 C42,94 62,76 96,72Z" fill="var(--blue)"/></g><circle cx="100" cy="94" r="16" fill="var(--gold)"/><path d="M66,110 C78,128 122,128 134,110 C140,144 124,166 100,180 C76,166 60,144 66,110Z" fill="var(--gold)"/><g transform="translate(100,147) scale(.72)"><path d="M0,-6 C-9,-15 -21,-16 -29,-12 L-29,13 C-20,9 -9,10 0,19 C9,10 20,9 29,13 L29,-12 C21,-16 9,-15 0,-6Z" fill="#ffffff" stroke="var(--rose)" stroke-width="3" stroke-linejoin="round"/><path d="M0,-6 L0,19" stroke="var(--rose)" stroke-width="2.5"/></g></svg><span>PadmaRamani<sup>™</sup></span></a>
-<nav><a href="#home">Home</a><a href="#about">About</a><a href="#work">What we do</a><a href="#products">Products</a></nav></div></header>
+<nav><a href="#home">Home</a><a href="#products">Products</a><a href="#work">What we do</a><a href="#about">About</a></nav></div></header>
 <main class="wrap">
 <section class="view" id="v-home"><div class="hero"><svg class="" viewBox="10 4 180 196" role="img" aria-label="PadmaRamani symbol"><circle cx="100" cy="28" r="20" fill="var(--blue)"/><path d="M92,54 C97,54 103,54 108,54 L108,72.5 C103,72 97,72 92,72.5Z" fill="var(--blue)"/><path d="M96,54 C46,54 14,90 14,124 C14,164 48,190 94,196 C60,174 42,150 42,122 C42,94 62,76 96,72Z" fill="var(--blue)"/><g transform="translate(200,0) scale(-1,1)"><path d="M96,54 C46,54 14,90 14,124 C14,164 48,190 94,196 C60,174 42,150 42,122 C42,94 62,76 96,72Z" fill="var(--blue)"/></g><circle cx="100" cy="94" r="16" fill="var(--gold)"/><path d="M66,110 C78,128 122,128 134,110 C140,144 124,166 100,180 C76,166 60,144 66,110Z" fill="var(--gold)"/><g transform="translate(100,147) scale(.72)"><path d="M0,-6 C-9,-15 -21,-16 -29,-12 L-29,13 C-20,9 -9,10 0,19 C9,10 20,9 29,13 L29,-12 C21,-16 9,-15 0,-6Z" fill="#ffffff" stroke="var(--rose)" stroke-width="3" stroke-linejoin="round"/><path d="M0,-6 L0,19" stroke="var(--rose)" stroke-width="2.5"/></g></svg><h1>Dreams created with care</h1><div class="rule"></div>
 <p>We are a small, independent company creating thoughtful apps that invite you to pause, play&nbsp;and&nbsp;keep&nbsp;learning.</p>
@@ -91,7 +91,7 @@ footer{border-top:1px solid var(--line);font-size:14px;color:var(--muted);paddin
 </main>
 <footer><div class="wrap">&copy; 2026 PadmaRamani LLC. All rights reserved.</div></footer>
 <script>
-function show(){var k=location.hash.slice(1);if(!document.getElementById('v-'+k))k='home';
+function show(){var k=location.hash.slice(1);if(!document.getElementById('v-'+k))k='products';
 document.querySelectorAll('.view').forEach(function(s){s.classList.toggle('on',s.id==='v-'+k)});
 document.querySelectorAll('nav a').forEach(function(a){a.classList.toggle('on',a.hash==='#'+k)});scrollTo(0,0)}
 addEventListener('hashchange',show);show();
